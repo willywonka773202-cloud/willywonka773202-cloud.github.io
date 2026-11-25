@@ -73,6 +73,24 @@
         "followers": 4,
         "posts": 6
       }
+    },
+    {
+      "checkedAt": "2026-11-25T02:45:27.104776+00:00",
+      "youtube": {
+        "subscribers": 114,
+        "videos": 325,
+        "views": 21599
+      },
+      "tiktok": {
+        "followers": 3243,
+        "likes": 15200,
+        "likesDisplay": "15.2K",
+        "likesApproximate": true
+      },
+      "x": {
+        "followers": 4,
+        "posts": 6
+      }
     }
   ]
 }
